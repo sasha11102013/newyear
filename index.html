@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050711">
+  <meta name="description" content="С Новым, 2027 годом, любимая. Тёплые пожелания, признание в любви и сердце, которое собирается, пока ты листаешь.">
+  <title>С Новым, 2027 годом, любимая ✦</title>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ffd899'/%3E%3Cstop offset='1' stop-color='%23ff7f9f'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23070a1b'/%3E%3Cpath d='M32 51S13 39.7 13 25.6A10.6 10.6 0 0 1 32 18.7a10.6 10.6 0 0 1 19 6.9C51 39.7 32 51 32 51Z' fill='url(%23g)'/%3E%3C/svg%3E">
+
+  <link rel="preload" href="assets/fonts/cormorant-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/cormorant-italic-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#wishes">Перейти к пожеланиям</a>
+
+  <!-- Фон: глубокий полуночный градиент и мягкие северные сияния -->
+  <div class="backdrop" aria-hidden="true">
+    <span class="aurora aurora--gold"></span>
+    <span class="aurora aurora--rose"></span>
+    <span class="aurora aurora--blue"></span>
+    <span class="backdrop__vignette"></span>
+  </div>
+
+  <!-- Canvas: снег, звёзды и сердце, которое собирается из двух половин -->
+  <canvas class="scene" id="scene" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="progress" aria-hidden="true">
+    <span class="progress__fill" id="progressFill"></span>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="В начало страницы">2027<span class="brand__star" aria-hidden="true">✦</span></a>
+    <span class="topbar__note" aria-hidden="true">С Новым годом</span>
+  </header>
+
+  <main id="top">
+
+    <!-- Первый экран -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero__copy">
+          <p class="eyebrow hero__eyebrow">С Новым, 2027 годом</p>
+          <h1 class="hero__title" id="hero-title">
+            <span>С Новым годом,</span>
+            <em>любимая</em>
+          </h1>
+          <p class="hero__lead">Пусть этот год начнётся с тепла твоих рук&nbsp;— и никогда не заканчивается.</p>
+          <a class="scroll-cue" href="#wishes">
+            <span class="scroll-cue__text">Листай — сердце собирается</span>
+            <span class="scroll-cue__line" aria-hidden="true"><span class="scroll-cue__spark"></span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Пожелания -->
+    <section class="wishes section" id="wishes" aria-labelledby="wishes-title">
+      <div class="container">
+        <div class="wishes__copy">
+          <div class="section__head reveal">
+            <p class="eyebrow">Мои пожелания</p>
+            <h2 class="section__title" id="wishes-title">Пусть твой 2027 будет <em>тёплым</em></h2>
+          </div>
+
+          <div class="wishes__list">
+            <article class="wish reveal" style="--delay: 80ms">
+              <div class="wish__side">
+                <span class="wish__num" aria-hidden="true">01</span>
+                <span class="wish__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M11 3.5l1.7 4.6 4.6 1.7-4.6 1.7L11 16.1l-1.7-4.6-4.6-1.7 4.6-1.7L11 3.5z"/>
+                    <path d="M18.6 15.4l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2z"/>
+                  </svg>
+                </span>
+              </div>
+              <div class="wish__body">
+                <h3>Пусть желания сбываются</h3>
+                <p>Всё, что ты загадаешь под бой курантов, пусть найдёт к тебе дорогу. А я буду рядом — помогать, верить и радоваться вместе с тобой.</p>
+              </div>
+            </article>
+
+            <article class="wish reveal" style="--delay: 160ms">
+              <div class="wish__side">
+                <span class="wish__num" aria-hidden="true">02</span>
+                <span class="wish__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="4"/>
+                    <path d="M12 2.5V5M12 19v2.5M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M2.5 12H5M19 12h2.5M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/>
+                  </svg>
+                </span>
+              </div>
+              <div class="wish__body">
+                <h3>Пусть глаза сияют</h3>
+                <p>Больше поводов смеяться до слёз, пробовать новое без страха и чувствовать: ты — на своём месте. Твоя улыбка — моё любимое начало года.</p>
+              </div>
+            </article>
+
+            <article class="wish reveal" style="--delay: 240ms">
+              <div class="wish__side">
+                <span class="wish__num" aria-hidden="true">03</span>
+                <span class="wish__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 20.5s-7.2-4.4-7.2-10.1a4.1 4.1 0 0 1 7.2-2.68 4.1 4.1 0 0 1 7.2 2.68c0 5.7-7.2 10.1-7.2 10.1z"/>
+                    <path d="M9.2 11.7l1.9 1.9 3.7-3.9"/>
+                  </svg>
+                </span>
+              </div>
+              <div class="wish__body">
+                <h3>Пусть сердце отдыхает</h3>
+                <p>Пусть в нём будет меньше тревог и больше тепла. Знай: рядом есть тот, кто ценит тебя, бережёт твой покой и всегда готов обнять.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Признание -->
+    <section class="love section" id="love" aria-labelledby="love-title">
+      <div class="container">
+        <div class="love__copy">
+          <div class="section__head reveal">
+            <p class="eyebrow">Самое главное</p>
+            <h2 class="section__title" id="love-title">Я люблю тебя.<br><em>И ценю каждый день.</em></h2>
+          </div>
+
+          <div class="love__text">
+            <p class="love__lead reveal">Я люблю тебя не за что-то — а за то, как с тобой становится тише, светлее и по-настоящему.</p>
+            <p class="reveal">Твой смех — моё любимое начало дня. Твоя доброта делает лучше даже обычный вторник. А твоя сила, о которой ты не всегда знаешь, восхищает меня каждый день.</p>
+            <p class="reveal">Спасибо, что выбираешь меня. Что слушаешь, понимаешь, ждёшь и наполняешь дом теплом. В новом году я хочу быть рядом ещё внимательнее: беречь твой покой, радоваться твоим победам и обнимать крепче, когда мир становится слишком шумным.</p>
+            <p class="love__sign reveal">Ты — моя гордость. Моя нежность. <span>Моё самое родное сердце.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Финал -->
+    <section class="final" id="final" aria-labelledby="final-title">
+      <div class="container final__container">
+        <div class="final__copy">
+          <div class="section__head reveal">
+            <p class="eyebrow">Накануне 2027 года</p>
+            <h2 class="section__title" id="final-title">Пусть этот год будет <em>нашим</em>.</h2>
+          </div>
+
+          <p class="final__lead reveal">Самое заветное желание я уже загадал: чтобы ты улыбалась как можно чаще. А всё остальное мы придумаем вместе.</p>
+
+          <p class="final__message reveal" style="--delay: 100ms">Ты — моё самое большое желание.<br><em>Я люблю тебя. С Новым годом!</em></p>
+
+          <a class="final__next reveal" href="#letter" style="--delay: 220ms">
+            <span>Открыть открытку</span>
+            <span class="final__next-arrow" aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Открытка с письмом: чтобы её открыть, нужно повернуть золотой ключ -->
+    <section class="letter" id="letter" aria-label="Открытка с письмом для тебя">
+      <div class="container">
+        <div class="postcard" id="postcard">
+
+          <!-- Замок и ключ (закрытое состояние) -->
+          <div class="postcard__cover" id="postcardCover">
+            <div class="postcard__cover-inner reveal">
+              <span class="postcard__lock" id="postcardLock" aria-hidden="true">
+                <svg viewBox="0 0 72 88" fill="none">
+                  <defs>
+                    <linearGradient id="lockShackle" x1="18" y1="10" x2="54" y2="42" gradientUnits="userSpaceOnUse">
+                      <stop offset="0" stop-color="#fff3d9"/>
+                      <stop offset="0.55" stop-color="#ffd48c"/>
+                      <stop offset="1" stop-color="#e09a52"/>
+                    </linearGradient>
+                    <linearGradient id="lockBody" x1="12" y1="38" x2="62" y2="82" gradientUnits="userSpaceOnUse">
+                      <stop offset="0" stop-color="#ffb48f"/>
+                      <stop offset="0.45" stop-color="#e66a8c"/>
+                      <stop offset="1" stop-color="#8f2f52"/>
+                    </linearGradient>
+                  </defs>
+                  <path class="postcard__shackle" d="M22 42V27a14 14 0 0 1 28 0v15" stroke="url(#lockShackle)" stroke-width="5.5" stroke-linecap="round"/>
+                  <rect x="10" y="38" width="52" height="42" rx="14" fill="url(#lockBody)" stroke="rgba(255,226,185,.55)" stroke-width="1.5"/>
+                  <rect x="15.5" y="43.5" width="41" height="31" rx="9" stroke="rgba(255,232,196,.28)" stroke-width="1"/>
+                  <path d="M36 69.5s-9.6-5.9-9.6-12.6a5.4 5.4 0 0 1 9.6-3.7 5.4 5.4 0 0 1 9.6 3.7c0 6.7-9.6 12.6-9.6 12.6z" fill="#2a0a1c"/>
+                </svg>
+              </span>
+
+              <p class="eyebrow postcard__eyebrow">Открытка для тебя</p>
+              <h2 class="postcard__title">Заперта на ключ</h2>
+              <p class="postcard__hint">Ключ — у тебя. Поверни его, и открытка откроется.</p>
+
+              <button class="postcard__key" id="postcardKey" type="button" aria-controls="postcardBody" aria-expanded="false">
+                <span class="postcard__key-icon" aria-hidden="true">
+                  <svg viewBox="0 0 128 48" fill="none">
+                    <defs>
+                      <linearGradient id="keyGold" x1="4" y1="6" x2="122" y2="42" gradientUnits="userSpaceOnUse">
+                        <stop offset="0" stop-color="#fff4dc"/>
+                        <stop offset="0.45" stop-color="#ffd58f"/>
+                        <stop offset="1" stop-color="#e39a4e"/>
+                      </linearGradient>
+                    </defs>
+                    <circle class="postcard__key-ring" cx="24" cy="24" r="27" fill="none" stroke="rgba(255, 216, 153, 0.34)" stroke-width="1.2" stroke-dasharray="3 7"/>
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M24 5a19 19 0 1 0 0 38 19 19 0 0 0 0-38Zm0 9.5a9.5 9.5 0 1 0 0 19 9.5 9.5 0 0 0 0-19Z" fill="url(#keyGold)"/>
+                    <rect x="41" y="20" width="80" height="8" rx="4" fill="url(#keyGold)"/>
+                    <rect x="52" y="14.5" width="8" height="19" rx="3.5" fill="url(#keyGold)"/>
+                    <rect x="92" y="26" width="8" height="13" rx="2.5" fill="url(#keyGold)"/>
+                    <rect x="106" y="26" width="8" height="9" rx="2.5" fill="url(#keyGold)"/>
+                  </svg>
+                </span>
+                <span class="postcard__key-label" id="postcardKeyLabel">Повернуть ключ</span>
+              </button>
+            </div>
+
+            <span class="postcard__flash" aria-hidden="true"></span>
+            <p class="visually-hidden" id="postcardStatus" role="status" aria-live="polite"></p>
+          </div>
+
+          <!-- Само письмо (открывается после поворота ключа) -->
+          <article class="letter__paper" id="postcardBody" tabindex="-1" hidden>
+            <span class="letter__seal" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 20.4s-7.2-4.4-7.2-10a4.1 4.1 0 0 1 7.2-2.7 4.1 4.1 0 0 1 7.2 2.7c0 5.6-7.2 10-7.2 10z" fill="currentColor"/>
+              </svg>
+            </span>
+
+            <p class="eyebrow letter__eyebrow">Открытка для тебя</p>
+            <h2 class="letter__title">Любимая,</h2>
+
+            <div class="letter__text">
+              <p class="letter__accent reveal" style="--delay: 80ms">Я так благодарен тебе за твою ласку и заботу. За то, как ты согреваешь меня одним взглядом, как бережно относишься к моим чувствам и как умеешь делать самый обычный день счастливым. Рядом с тобой я стал по-настоящему счастливым — и каждый день благодарю судьбу за то, что ты есть.</p>
+              <p class="reveal" style="--delay: 150ms">Я хочу остаться с тобой навсегда. Не только встретить этот Новый год, но и все следующие — делить с тобой утро и вечер, радости и тревоги, дом и дороги. Беречь тебя, поддерживать и каждый день доказывать, как сильно я тебя люблю.</p>
+              <p class="letter__closing reveal" style="--delay: 220ms">Спасибо, что ты есть. С Новым годом, моя родная.</p>
+              <p class="letter__accent letter__final reveal" style="--delay: 300ms"><em class="letter__pet">Котик,</em> я очень сильно тебя люблю и очень сильно благодарен тебе за всё. Хочу, чтобы мы остались навсегда. Ещё раз с Новым годом!!!</p>
+            </div>
+
+            <p class="letter__sign reveal" style="--delay: 380ms">Навсегда твой <span aria-hidden="true">✦</span></p>
+
+            <button class="postcard__again reveal" id="postcardAgain" type="button" style="--delay: 460ms">
+              <span aria-hidden="true">↺</span>
+              Закрыть открытку
+            </button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>С любовью</span>
+      <span class="footer__star" aria-hidden="true">✦</span>
+      <span>2027</span>
+    </footer>
+
+  </main>
+</body>
+</html>
